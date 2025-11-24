@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Hub - Home & Featured</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/featured.css"> 
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-book"></i> Book Hub
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">FEATURED</a></li>
+                <li><a href="GALLERY.html">GALLERY</a></li>
+                <li><a href="BLOG.HTML">ABOUT US</a></li>
+                <li><a href="CONTACT US.html">CONTACT US</a></li>
+            </ul>
+        </nav>
+
+        <a href="login.html" class="login-button">Login</a>
+        <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+    </header>
+
+    <main class="main-content">
+        <h1>Explore Our Featured Categories</h1>
+        <div class="book-categories-container">
+            
+            <a href="GALLERY - motivation.html" class="book-card motivational">
+                <img src="featured img/motivation.jpg" alt="Motivational Books">
+                <h2>Motivation </h2>
+                <span>›</span>
+            </a>
+
+            <a href="GALLERY - horror.html" class="book-card horror">
+                <img src="featured img/horror.jpg" alt="Horror Books">
+                <h2>Horror </h2>
+                <span>›</span>
+            </a>
+
+            <a href="GALLERY - mystery.html" class="book-card mystery">
+                <img src="featured img/mystery.jpg" alt="Mystery Books">
+                <h2>Mystery </h2>
+                <span>›</span>
+            </a>
+
+            <a href="GALLERY - novels.html" class="book-card novels">
+                <img src="featured img/novels.jpg" alt="Novels">
+                <h2>Novels</h2>
+                <span>›</span>
+            </a>
+
+            <a href="GALLERY - fiction.html" class="book-card fiction">
+                <img src="featured img/fiction.jpg" alt="Fiction Books">
+                <h2>Fiction </h2>
+                <span>›</span>
+            </a>
+
+            <div class="book-card white">
+                <p>Coming Soon...</p>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-column">
+                <h3>Book Hub</h3>
+                <p>Book Hub is your one-stop destination for stories, knowledge, and imagination.<br />
+                   Explore, read, and grow with us.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="FEATURED.html">Featured</a></li>
+                    <li><a href="GALLERY.html">Gallery</a></li>
+                    <li><a href="BLOG.HTML">About Us</a></li>
+                    <li><a href="CONTACT US.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Help & Support</h3>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Stay Updated</h3>
+                <p>Subscribe to get latest book updates &amp; recommendations.</p>
+                <form action="#" method="post" onsubmit="return false;">
+                    <input type="email" class="subscribe-input" placeholder="Enter your email" required />
+                    <button type="submit" class="subscribe-button">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="social-links">
+                <span>Facebook</span> | <span>Instagram</span> | <span>Twitter</span>
+            </div>
+            <p>“A reader lives a thousand lives before he dies.” – George R.R. Martin</p>
+            <p>© 2025 Book Hub. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Hamburger Menu (retained for responsiveness)
+        function toggleMenu() {
+            document.querySelector('.nav-menu ul').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

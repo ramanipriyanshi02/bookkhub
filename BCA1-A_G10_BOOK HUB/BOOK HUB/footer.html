@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Footer Example</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #fff;
+  }
+  .footer {
+    background-color: #121212;
+    padding: 40px 20px;
+  }
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+  }
+  .footer-column {
+    flex: 1 1 220px;
+    margin: 10px;
+  }
+  .footer-column h3 {
+    color: #f7b200; /* yellow color similar to image */
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+  .footer-column p,
+  .footer-column a,
+  .footer-column li {
+    color: #eee;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .footer-column ul li {
+    margin-bottom: 8px;
+  }
+  .footer-column ul li a {
+    text-decoration: none;
+    color: #eee;
+  }
+  .footer-column ul li a:hover {
+    text-decoration: underline;
+  }
+  .subscribe-input {
+    padding: 8px 14px;
+    border-radius: 5px 0 0 5px;
+    border: none;
+    width: 70%;
+    max-width: 250px;
+    font-size: 14px;
+    outline: none;
+  }
+  .subscribe-button {
+    background-color: #f7b200;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+    color: #eee;
+    font-size: 14px;
+  }
+  .social-links {
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+  .social-links span,
+  .social-links a {
+    color: #f7b200;
+    text-decoration: none;
+    margin: 0 6px;
+  }
+  .social-links a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-column">
+        <h3>Book Hub</h3>
+        <p>Book Hub is your one-stop destination for stories, knowledge, and imagination.<br />
+           Explore, read, and grow with us.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Download</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Help & Support</h3>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Stay Updated</h3>
+        <p>Subscribe to get latest book updates &amp; recommendations.</p>
+        <form action="#" method="post" onsubmit="return false;">
+          <input type="email" class="subscribe-input" placeholder="Enter your email" required />
+          <button type="submit" class="subscribe-button">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="social-links">
+        <span>Facebook</span> | <span>Instagram</span> | <span>Twitter</span>
+      </div>
+      <p>“A reader lives a thousand lives before he dies.” – George R.R. Martin</p>
+      <p>© 2025 Book Hub. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
